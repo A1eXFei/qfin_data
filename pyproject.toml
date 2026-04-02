@@ -1,0 +1,16 @@
+[project]
+name = "qfin-data"
+version = "0.1.0"
+description = "基于baostock库的金融数据存储和管理系统"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "baostock",
+    "pandas",
+    "sqlalchemy",
+    "APScheduler",
+    "python-dotenv"
+]
+
+[tool.uv]
+index-url = "https://pypi.tuna.tsinghua.edu.cn/simple"

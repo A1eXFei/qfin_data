@@ -1,0 +1,181 @@
+2026-04-02 23:11:26,446 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,447 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,447 baostock_api INFO - baostock 登出成功
+2026-04-02 23:11:26,448 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,478 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,481 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,484 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:26,484 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:11:26,507 database ERROR - 数据库表结构初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 23:11:26,692 main INFO - 正在初始化数据库...
+2026-04-02 23:11:26,694 database ERROR - 数据库表结构初始化失败: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 23:11:27,190 tasks INFO - 开始更新证券基本资料: 2026-04-02 23:11:27.190811
+2026-04-02 23:11:27,190 baostock_api INFO - baostock 登录成功
+2026-04-02 23:11:27,191 tasks ERROR - 更新证券基本资料失败: 'MockResult' object has no attribute 'next'
+2026-04-02 23:11:27,191 baostock_api INFO - baostock 登出成功
+2026-04-02 23:11:27,427 utils INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-04-02 23:11:27,429 utils ERROR - 导出 K 线数据失败: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 23:24:49,322 database INFO - 数据库表结构初始化成功
+2026-04-02 23:24:49,333 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:24:49,333 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:24:49,334 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:24:49,334 database ERROR - 数据库表结构初始化失败: (builtins.NoneType) None
+[SQL: database does not exist]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-02 23:26:14,531 database INFO - 数据库表结构初始化成功
+2026-04-02 23:26:14,559 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:26:14,560 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:26:14,560 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:26:14,561 database INFO - 数据库表结构初始化成功
+2026-04-02 23:26:49,784 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,785 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,785 baostock_api INFO - baostock 登出成功
+2026-04-02 23:26:49,786 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,814 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,816 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,819 baostock_api INFO - baostock 登录成功
+2026-04-02 23:26:49,819 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:26:49,861 database INFO - 数据库表结构初始化成功
+2026-04-02 23:26:49,873 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:26:49,873 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:26:49,874 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:26:49,874 database INFO - 数据库表结构初始化成功
+2026-04-02 23:26:49,875 main INFO - 正在初始化数据库...
+2026-04-02 23:26:49,882 database INFO - 数据库表结构初始化成功
+2026-04-02 23:26:49,883 main INFO - 正在设置定时任务...
+2026-04-02 23:26:49,883 main INFO - 正在启动服务...
+2026-04-02 23:26:49,883 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:28:10,601 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,602 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,602 baostock_api INFO - baostock 登出成功
+2026-04-02 23:28:10,603 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,633 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,637 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,640 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:10,640 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:28:10,681 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:10,692 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:28:10,693 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:28:10,693 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:28:10,694 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:10,695 main INFO - 正在初始化数据库...
+2026-04-02 23:28:10,702 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:10,702 main INFO - 正在设置定时任务...
+2026-04-02 23:28:10,702 main INFO - 正在启动服务...
+2026-04-02 23:28:10,703 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:28:38,407 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,408 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,408 baostock_api INFO - baostock 登出成功
+2026-04-02 23:28:38,409 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,438 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,442 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,445 baostock_api INFO - baostock 登录成功
+2026-04-02 23:28:38,445 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:28:38,487 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:38,498 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:28:38,499 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:28:38,499 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:28:38,500 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:38,501 main INFO - 正在初始化数据库...
+2026-04-02 23:28:38,508 database INFO - 数据库表结构初始化成功
+2026-04-02 23:28:38,508 main INFO - 正在设置定时任务...
+2026-04-02 23:28:38,509 main INFO - 正在启动服务...
+2026-04-02 23:28:38,509 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:29:30,600 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,600 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,600 baostock_api INFO - baostock 登出成功
+2026-04-02 23:29:30,601 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,632 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,636 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,639 baostock_api INFO - baostock 登录成功
+2026-04-02 23:29:30,639 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:29:30,681 database INFO - 数据库表结构初始化成功
+2026-04-02 23:29:30,692 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:29:30,693 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:29:30,694 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:29:30,694 database INFO - 数据库表结构初始化成功
+2026-04-02 23:29:30,695 main INFO - 正在初始化数据库...
+2026-04-02 23:29:30,703 database INFO - 数据库表结构初始化成功
+2026-04-02 23:29:30,703 main INFO - 正在设置定时任务...
+2026-04-02 23:29:30,703 main INFO - 正在启动服务...
+2026-04-02 23:29:30,703 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:30:03,295 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,296 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,296 baostock_api INFO - baostock 登出成功
+2026-04-02 23:30:03,297 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,298 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,299 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,300 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:03,300 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:30:03,342 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:03,353 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:30:03,354 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:30:03,354 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:30:03,355 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:03,355 main INFO - 正在初始化数据库...
+2026-04-02 23:30:03,363 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:03,363 main INFO - 正在设置定时任务...
+2026-04-02 23:30:03,363 main INFO - 正在启动服务...
+2026-04-02 23:30:03,363 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:30:09,658 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,659 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,659 baostock_api INFO - baostock 登出成功
+2026-04-02 23:30:09,660 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,661 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,661 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,662 baostock_api INFO - baostock 登录成功
+2026-04-02 23:30:09,662 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:30:09,705 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:09,715 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:30:09,717 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:30:09,717 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:30:09,718 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:09,718 main INFO - 正在初始化数据库...
+2026-04-02 23:30:09,726 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:09,726 main INFO - 正在设置定时任务...
+2026-04-02 23:30:09,726 main INFO - 正在启动服务...
+2026-04-02 23:30:09,727 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:30:20,348 main INFO - 正在初始化数据库...
+2026-04-02 23:30:20,390 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:20,390 main INFO - 正在设置定时任务...
+2026-04-02 23:30:20,391 main INFO - 正在启动服务...
+2026-04-02 23:30:20,391 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:30:29,900 main INFO - 正在初始化数据库...
+2026-04-02 23:30:29,941 database INFO - 数据库表结构初始化成功
+2026-04-02 23:30:29,941 main INFO - 正在设置定时任务...
+2026-04-02 23:30:29,942 main INFO - 正在启动服务...
+2026-04-02 23:30:29,942 main INFO - 服务已启动，按 Ctrl+C 停止
+2026-04-02 23:31:38,912 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,912 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,913 baostock_api INFO - baostock 登出成功
+2026-04-02 23:31:38,913 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,914 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,915 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,916 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:38,916 baostock_api ERROR - 获取 600000.SH K 线数据失败: error
+2026-04-02 23:31:38,959 database INFO - 数据库表结构初始化成功
+2026-04-02 23:31:38,970 database INFO - 数据库 qfin_data 创建成功
+2026-04-02 23:31:38,972 database INFO - 数据库 qfin_data 已存在
+2026-04-02 23:31:38,972 database INFO - 数据库不存在，正在创建...
+2026-04-02 23:31:38,973 database INFO - 数据库表结构初始化成功
+2026-04-02 23:31:39,036 tasks INFO - 开始更新证券基本资料: 2026-04-02 23:31:39.036228
+2026-04-02 23:31:39,036 baostock_api INFO - baostock 登录成功
+2026-04-02 23:31:39,036 tasks ERROR - 更新证券基本资料失败: 'MockResult' object has no attribute 'next'
+2026-04-02 23:31:39,036 baostock_api INFO - baostock 登出成功
+2026-04-02 23:31:39,273 utils INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-04-02 23:31:39,278 utils WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
