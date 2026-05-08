@@ -1,0 +1,136 @@
+2026-05-08 00:26:26,071 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:35:21,940 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,942 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,942 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:35:21,944 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,949 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,952 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,955 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:21,955 baostock_api:79 ERROR - 获取 600000.SH K 线数据失败: error
+2026-05-08 00:35:21,997 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:35:22,723 tasks:73 INFO - 开始更新证券基本资料: 2026-05-08 00:35:22.723574
+2026-05-08 00:35:22,724 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:22,724 tasks:126 ERROR - 更新证券基本资料失败: 'MockResult' object has no attribute 'next'
+2026-05-08 00:35:22,724 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:35:23,013 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:35:23,019 utils:141 WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:35:36,218 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,220 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,220 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:35:36,223 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,227 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,230 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,235 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,235 baostock_api:79 ERROR - 获取 600000.SH K 线数据失败: error
+2026-05-08 00:35:36,278 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:35:36,776 tasks:73 INFO - 开始更新证券基本资料: 2026-05-08 00:35:36.776350
+2026-05-08 00:35:36,776 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:35:36,776 tasks:126 ERROR - 更新证券基本资料失败: 'MockResult' object has no attribute 'next'
+2026-05-08 00:35:36,776 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:35:37,099 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:35:37,105 utils:141 WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:37:21,552 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,555 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,555 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:37:21,558 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,561 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,564 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,567 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:37:21,567 baostock_api:79 ERROR - 获取 600000.SH K 线数据失败: error
+2026-05-08 00:37:21,610 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:37:21,817 tasks:73 INFO - 开始更新证券基本资料: 2026-05-08 00:37:21.817871
+2026-05-08 00:37:21,824 tasks:123 INFO - 证券基本资料更新完成: 2026-05-08 00:37:21.824696
+2026-05-08 00:37:22,323 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:37:22,327 utils:141 WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:39:38,947 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,950 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,950 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:39:38,953 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,958 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,961 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,964 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:39:38,964 baostock_api:79 ERROR - 获取 600000.SH K 线数据失败: error
+2026-05-08 00:39:39,006 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:39:39,179 tasks:73 INFO - 开始更新证券基本资料: 2026-05-08 00:39:39.179545
+2026-05-08 00:39:39,187 tasks:123 INFO - 证券基本资料更新完成: 2026-05-08 00:39:39.187689
+2026-05-08 00:39:39,243 tasks:260 INFO - 开始更新 A 股 d K 线数据: 2026-05-08 00:39:39.243391
+2026-05-08 00:39:39,245 tasks:273 INFO - 共 1 只股票需要更新 d K 线数据
+2026-05-08 00:39:39,245 tasks:277 INFO - 开始处理复权类型 1 的 d K 线数据
+2026-05-08 00:39:39,249 tasks:251 ERROR - 处理 600000.SH d K 线数据失败（复权类型：1）: (_duckdb.CatalogException) Catalog Error: Table with name stock_k_data_daily_backward does not exist!
+Did you mean "stock_k_data_daily_raw"?
+
+LINE 2: FROM stock_k_data_daily_backward 
+             ^
+[SQL: SELECT stock_k_data_daily_backward.id AS stock_k_data_daily_backward_id, stock_k_data_daily_backward.date AS stock_k_data_daily_backward_date, stock_k_data_daily_backward.code AS stock_k_data_daily_backward_code, stock_k_data_daily_backward.open AS stock_k_data_daily_backward_open, stock_k_data_daily_backward.high AS stock_k_data_daily_backward_high, stock_k_data_daily_backward.low AS stock_k_data_daily_backward_low, stock_k_data_daily_backward.close AS stock_k_data_daily_backward_close, stock_k_data_daily_backward.preclose AS stock_k_data_daily_backward_preclose, stock_k_data_daily_backward.volume AS stock_k_data_daily_backward_volume, stock_k_data_daily_backward.amount AS stock_k_data_daily_backward_amount, stock_k_data_daily_backward.turn AS stock_k_data_daily_backward_turn, stock_k_data_daily_backward.tradestatus AS stock_k_data_daily_backward_tradestatus, stock_k_data_daily_backward.pct_chg AS stock_k_data_daily_backward_pct_chg, stock_k_data_daily_backward.is_st AS stock_k_data_daily_backward_is_st, stock_k_data_daily_backward.created_at AS stock_k_data_daily_backward_created_at 
+FROM stock_k_data_daily_backward 
+WHERE stock_k_data_daily_backward.code = $1 ORDER BY stock_k_data_daily_backward.date DESC 
+ LIMIT $2]
+[parameters: ('600000.SH', 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 00:39:39,250 tasks:277 INFO - 开始处理复权类型 2 的 d K 线数据
+2026-05-08 00:39:39,252 tasks:251 ERROR - 处理 600000.SH d K 线数据失败（复权类型：2）: (_duckdb.CatalogException) Catalog Error: Table with name stock_k_data_daily_forward does not exist!
+Did you mean "stock_k_data_daily_raw"?
+
+LINE 2: FROM stock_k_data_daily_forward 
+             ^
+[SQL: SELECT stock_k_data_daily_forward.id AS stock_k_data_daily_forward_id, stock_k_data_daily_forward.date AS stock_k_data_daily_forward_date, stock_k_data_daily_forward.code AS stock_k_data_daily_forward_code, stock_k_data_daily_forward.open AS stock_k_data_daily_forward_open, stock_k_data_daily_forward.high AS stock_k_data_daily_forward_high, stock_k_data_daily_forward.low AS stock_k_data_daily_forward_low, stock_k_data_daily_forward.close AS stock_k_data_daily_forward_close, stock_k_data_daily_forward.preclose AS stock_k_data_daily_forward_preclose, stock_k_data_daily_forward.volume AS stock_k_data_daily_forward_volume, stock_k_data_daily_forward.amount AS stock_k_data_daily_forward_amount, stock_k_data_daily_forward.turn AS stock_k_data_daily_forward_turn, stock_k_data_daily_forward.tradestatus AS stock_k_data_daily_forward_tradestatus, stock_k_data_daily_forward.pct_chg AS stock_k_data_daily_forward_pct_chg, stock_k_data_daily_forward.is_st AS stock_k_data_daily_forward_is_st, stock_k_data_daily_forward.created_at AS stock_k_data_daily_forward_created_at 
+FROM stock_k_data_daily_forward 
+WHERE stock_k_data_daily_forward.code = $1 ORDER BY stock_k_data_daily_forward.date DESC 
+ LIMIT $2]
+[parameters: ('600000.SH', 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 00:39:39,253 tasks:277 INFO - 开始处理复权类型 3 的 d K 线数据
+2026-05-08 00:39:39,260 tasks:302 INFO - 共获取 1 条 d K 线数据（复权类型：3），开始批量插入
+2026-05-08 00:39:39,263 tasks:311 ERROR - 更新 A 股 d K 线数据失败: Instance <StockKDataDailyRaw at 0x7f74e9129ca0> has a NULL identity key.  If this is an auto-generated value, check that the database table allows generation of new primary key values, and that the mapped Column object is configured to expect these generated values.  Ensure also that this flush() is not occurring at an inappropriate time, such as within a load() event.
+2026-05-08 00:39:39,263 tasks:315 INFO - A 股 d K 线数据更新完成: 2026-05-08 00:39:39.263905
+2026-05-08 00:39:39,264 tasks:316 INFO - 今日 API 请求次数: 1
+2026-05-08 00:39:39,340 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:39:39,350 utils:178 INFO - 导出成功: exports/600000.SH_d_adjust3_2026-04-01_2026-04-01_20260508003939.csv
+2026-05-08 00:39:39,367 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:39:39,370 utils:141 WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:40:59,211 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,213 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,213 baostock_api:30 INFO - baostock 登出成功
+2026-05-08 00:40:59,215 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,219 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,221 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,226 baostock_api:19 INFO - baostock 登录成功
+2026-05-08 00:40:59,226 baostock_api:79 ERROR - 获取 600000.SH K 线数据失败: error
+2026-05-08 00:40:59,266 database:59 INFO - DuckDB 数据库表结构初始化成功
+2026-05-08 00:40:59,462 tasks:73 INFO - 开始更新证券基本资料: 2026-05-08 00:40:59.462754
+2026-05-08 00:40:59,471 tasks:123 INFO - 证券基本资料更新完成: 2026-05-08 00:40:59.471562
+2026-05-08 00:40:59,531 tasks:260 INFO - 开始更新 A 股 d K 线数据: 2026-05-08 00:40:59.531160
+2026-05-08 00:40:59,533 tasks:273 INFO - 共 1 只股票需要更新 d K 线数据
+2026-05-08 00:40:59,533 tasks:277 INFO - 开始处理复权类型 1 的 d K 线数据
+2026-05-08 00:40:59,537 tasks:251 ERROR - 处理 600000.SH d K 线数据失败（复权类型：1）: (_duckdb.CatalogException) Catalog Error: Table with name stock_k_data_daily_backward does not exist!
+Did you mean "stock_k_data_daily_raw"?
+
+LINE 2: FROM stock_k_data_daily_backward 
+             ^
+[SQL: SELECT stock_k_data_daily_backward.id AS stock_k_data_daily_backward_id, stock_k_data_daily_backward.date AS stock_k_data_daily_backward_date, stock_k_data_daily_backward.code AS stock_k_data_daily_backward_code, stock_k_data_daily_backward.open AS stock_k_data_daily_backward_open, stock_k_data_daily_backward.high AS stock_k_data_daily_backward_high, stock_k_data_daily_backward.low AS stock_k_data_daily_backward_low, stock_k_data_daily_backward.close AS stock_k_data_daily_backward_close, stock_k_data_daily_backward.preclose AS stock_k_data_daily_backward_preclose, stock_k_data_daily_backward.volume AS stock_k_data_daily_backward_volume, stock_k_data_daily_backward.amount AS stock_k_data_daily_backward_amount, stock_k_data_daily_backward.turn AS stock_k_data_daily_backward_turn, stock_k_data_daily_backward.tradestatus AS stock_k_data_daily_backward_tradestatus, stock_k_data_daily_backward.pct_chg AS stock_k_data_daily_backward_pct_chg, stock_k_data_daily_backward.is_st AS stock_k_data_daily_backward_is_st, stock_k_data_daily_backward.created_at AS stock_k_data_daily_backward_created_at 
+FROM stock_k_data_daily_backward 
+WHERE stock_k_data_daily_backward.code = $1 ORDER BY stock_k_data_daily_backward.date DESC 
+ LIMIT $2]
+[parameters: ('600000.SH', 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 00:40:59,538 tasks:277 INFO - 开始处理复权类型 2 的 d K 线数据
+2026-05-08 00:40:59,540 tasks:251 ERROR - 处理 600000.SH d K 线数据失败（复权类型：2）: (_duckdb.CatalogException) Catalog Error: Table with name stock_k_data_daily_forward does not exist!
+Did you mean "stock_k_data_daily_raw"?
+
+LINE 2: FROM stock_k_data_daily_forward 
+             ^
+[SQL: SELECT stock_k_data_daily_forward.id AS stock_k_data_daily_forward_id, stock_k_data_daily_forward.date AS stock_k_data_daily_forward_date, stock_k_data_daily_forward.code AS stock_k_data_daily_forward_code, stock_k_data_daily_forward.open AS stock_k_data_daily_forward_open, stock_k_data_daily_forward.high AS stock_k_data_daily_forward_high, stock_k_data_daily_forward.low AS stock_k_data_daily_forward_low, stock_k_data_daily_forward.close AS stock_k_data_daily_forward_close, stock_k_data_daily_forward.preclose AS stock_k_data_daily_forward_preclose, stock_k_data_daily_forward.volume AS stock_k_data_daily_forward_volume, stock_k_data_daily_forward.amount AS stock_k_data_daily_forward_amount, stock_k_data_daily_forward.turn AS stock_k_data_daily_forward_turn, stock_k_data_daily_forward.tradestatus AS stock_k_data_daily_forward_tradestatus, stock_k_data_daily_forward.pct_chg AS stock_k_data_daily_forward_pct_chg, stock_k_data_daily_forward.is_st AS stock_k_data_daily_forward_is_st, stock_k_data_daily_forward.created_at AS stock_k_data_daily_forward_created_at 
+FROM stock_k_data_daily_forward 
+WHERE stock_k_data_daily_forward.code = $1 ORDER BY stock_k_data_daily_forward.date DESC 
+ LIMIT $2]
+[parameters: ('600000.SH', 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 00:40:59,541 tasks:277 INFO - 开始处理复权类型 3 的 d K 线数据
+2026-05-08 00:40:59,547 tasks:302 INFO - 共获取 1 条 d K 线数据（复权类型：3），开始批量插入
+2026-05-08 00:40:59,552 tasks:314 INFO - 批量插入完成
+2026-05-08 00:40:59,552 tasks:322 INFO - A 股 d K 线数据更新完成: 2026-05-08 00:40:59.552669
+2026-05-08 00:40:59,552 tasks:323 INFO - 今日 API 请求次数: 1
+2026-05-08 00:40:59,578 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:40:59,586 utils:178 INFO - 导出成功: exports/600000.SH_d_adjust3_2026-04-01_2026-04-01_20260508004059.csv
+2026-05-08 00:40:59,603 utils:121 INFO - 开始导出 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01
+2026-05-08 00:40:59,606 utils:141 WARNING - 没有找到 600000.SH d K 线数据（复权类型：3）: 2026-04-01 到 2026-04-01

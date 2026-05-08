@@ -1,20 +1,17 @@
 import os
 from dotenv import load_dotenv
 
-# 加载环境变量
 load_dotenv()
 
-# 数据库配置
-DATABASE_CONFIG = {
-    'user': os.getenv('DB_USER', 'postgres'),
-    'password': os.getenv('DB_PASSWORD', 'postgres'),
-    'host': os.getenv('DB_HOST', 'localhost'),
-    'port': os.getenv('DB_PORT', '5432'),
-    'database': os.getenv('DB_NAME', 'qfin_data')
-}
+# DuckDB 数据库配置
+DUCKDB_PATH = os.getenv('DUCKDB_PATH', 'data/qfin_data.duckdb')
+DATABASE_URL = f"duckdb:///{DUCKDB_PATH}"
 
-# 数据库连接字符串
-DATABASE_URL = f"postgresql://{DATABASE_CONFIG['user']}:{DATABASE_CONFIG['password']}@{DATABASE_CONFIG['host']}:{DATABASE_CONFIG['port']}/{DATABASE_CONFIG['database']}"
+# 数据库配置（保留兼容性）
+DATABASE_CONFIG = {
+    'path': DUCKDB_PATH,
+    'database': os.path.basename(DUCKDB_PATH)
+}
 
 # 定时任务配置
 SCHEDULER_CONFIG = {

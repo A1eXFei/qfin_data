@@ -1,16 +1,30 @@
-from sqlalchemy import create_engine
+import os
+from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker
-from sqlalchemy.exc import SQLAlchemyError, OperationalError
-from urllib.parse import urlparse
+from sqlalchemy.exc import SQLAlchemyError
 
-from .config import DATABASE_URL
+from .config import DATABASE_URL, DUCKDB_PATH
 from .models import Base
 
-# 创建数据库引擎
-engine = create_engine(DATABASE_URL)
 
-# 创建会话工厂
+def ensure_data_directory():
+    """确保数据目录存在"""
+    db_dir = os.path.dirname(DUCKDB_PATH)
+    if db_dir and not os.path.exists(db_dir):
+        os.makedirs(db_dir, exist_ok=True)
+
+
+ensure_data_directory()
+
+engine = create_engine(
+    DATABASE_URL,
+    connect_args={"read_only": False},
+    pool_pre_ping=True,
+    echo=False
+)
+
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+
 
 def get_db():
     """获取数据库会话"""
@@ -20,58 +34,107 @@ def get_db():
     finally:
         db.close()
 
-def create_database_if_not_exists():
-    """如果数据库不存在，则创建它"""
-    # 导入 logger
-    from .utils import logger
-    
-    # 解析数据库 URL
-    parsed_url = urlparse(DATABASE_URL)
-    db_name = parsed_url.path[1:]  # 去掉开头的 '/' 字符
-    
-    # 构建连接到默认 postgres 数据库的 URL
-    default_url = f"{parsed_url.scheme}://{parsed_url.netloc}/postgres"
-    
-    try:
-        # 连接到默认数据库
-        default_engine = create_engine(default_url)
-        with default_engine.connect() as conn:
-            # 检查数据库是否存在
-            result = conn.execute(
-                "SELECT 1 FROM pg_database WHERE datname = %s", 
-                (db_name,)
-            )
-            if not result.fetchone():
-                # 创建数据库
-                conn.execute(f"CREATE DATABASE {db_name}")
-                logger.info(f"数据库 {db_name} 创建成功")
-            else:
-                logger.info(f"数据库 {db_name} 已存在")
-    except Exception as e:
-        logger.error(f"创建数据库失败: {e}")
-        raise
 
 def init_db():
     """初始化数据库和表结构"""
-    # 导入 logger
     from .utils import logger
-    
+
     try:
-        # 尝试连接数据库
         with engine.connect() as conn:
-            pass
-    except OperationalError as e:
-        # 如果是数据库不存在的错误，创建数据库
-        if "database does not exist" in str(e):
-            logger.info("数据库不存在，正在创建...")
-            create_database_if_not_exists()
-        else:
-            raise
-    
-    try:
-        # 创建所有表
-        Base.metadata.create_all(bind=engine)
-        logger.info("数据库表结构初始化成功")
+            conn.execute(text("""
+                CREATE TABLE IF NOT EXISTS stock_basic (
+                    code VARCHAR(10) PRIMARY KEY,
+                    code_name VARCHAR(50) NOT NULL,
+                    ipo_date DATE,
+                    out_date DATE,
+                    type INTEGER NOT NULL,
+                    status INTEGER NOT NULL,
+                    updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+                )
+            """))
+            
+            _create_k_data_tables(conn)
+            
+            conn.commit()
+        logger.info("DuckDB 数据库表结构初始化成功")
     except SQLAlchemyError as e:
         logger.error(f"数据库表结构初始化失败: {e}")
         raise
+
+
+def _create_k_data_tables(conn):
+    """创建 K 线数据表"""
+    
+    base_create_sql = """
+        CREATE TABLE IF NOT EXISTS {table_name} (
+            id BIGINT,
+            date DATE NOT NULL,
+            code VARCHAR(10) NOT NULL,
+            open DECIMAL(10, 4) NOT NULL,
+            high DECIMAL(10, 4) NOT NULL,
+            low DECIMAL(10, 4) NOT NULL,
+            close DECIMAL(10, 4) NOT NULL,
+            preclose DECIMAL(10, 4),
+            volume BIGINT NOT NULL,
+            amount DECIMAL(20, 4) NOT NULL,
+            turn DECIMAL(10, 6),
+            tradestatus INTEGER NOT NULL,
+            pct_chg DECIMAL(10, 6),
+            is_st INTEGER NOT NULL,
+            created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+        )
+    """
+    
+    minute_create_sql = """
+        CREATE TABLE IF NOT EXISTS {table_name} (
+            id BIGINT,
+            date DATE NOT NULL,
+            code VARCHAR(10) NOT NULL,
+            open DECIMAL(10, 4) NOT NULL,
+            high DECIMAL(10, 4) NOT NULL,
+            low DECIMAL(10, 4) NOT NULL,
+            close DECIMAL(10, 4) NOT NULL,
+            preclose DECIMAL(10, 4),
+            volume BIGINT NOT NULL,
+            amount DECIMAL(20, 4) NOT NULL,
+            turn DECIMAL(10, 6),
+            tradestatus INTEGER NOT NULL,
+            pct_chg DECIMAL(10, 6),
+            is_st INTEGER NOT NULL,
+            created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+            time VARCHAR(15)
+        )
+    """
+    
+    tables = [
+        'stock_k_data_daily_raw',
+        'stock_k_data_daily_forward',
+        'stock_k_data_daily_backward',
+        'stock_k_data_weekly_raw',
+        'stock_k_data_weekly_forward',
+        'stock_k_data_weekly_backward',
+        'stock_k_data_monthly_raw',
+        'stock_k_data_monthly_forward',
+        'stock_k_data_monthly_backward',
+    ]
+    
+    minute_tables = [
+        'stock_k_data_5min_raw',
+        'stock_k_data_5min_forward',
+        'stock_k_data_5min_backward',
+        'stock_k_data_15min_raw',
+        'stock_k_data_15min_forward',
+        'stock_k_data_15min_backward',
+        'stock_k_data_30min_raw',
+        'stock_k_data_30min_forward',
+        'stock_k_data_30min_backward',
+        'stock_k_data_60min_raw',
+        'stock_k_data_60min_forward',
+        'stock_k_data_60min_backward',
+    ]
+    
+    for table in tables:
+        conn.execute(text(base_create_sql.format(table_name=table)))
+    
+    for table in minute_tables:
+        conn.execute(text(minute_create_sql.format(table_name=table)))

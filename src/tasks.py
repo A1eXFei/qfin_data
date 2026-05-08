@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
 from sqlalchemy.orm import Session
-from sqlalchemy import desc
+from sqlalchemy import desc, func
 from apscheduler.schedulers.background import BackgroundScheduler
 from apscheduler.triggers.cron import CronTrigger
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -300,7 +300,14 @@ def update_stock_k_data(frequency="d"):
             # 批量插入数据
             if all_k_data:
                 logger.info(f"共获取 {len(all_k_data)} 条 {frequency} K 线数据（复权类型：{adjustflag}），开始批量插入")
+                
+                # 获取当前最大 id
+                max_id_result = db.query(func.max(k_data_model.id)).scalar()
+                current_id = max_id_result if max_id_result else 0
+                
                 for data in all_k_data:
+                    current_id += 1
+                    data['id'] = current_id
                     new_k_data = k_data_model(**data)
                     db.add(new_k_data)
                 db.commit()
